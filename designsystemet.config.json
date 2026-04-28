@@ -5,16 +5,17 @@
     "theme": {
       "colors": {
         "main": {
-          "accent": "#226507",
-          "main-color-2": "#5caac7"
+          "accent": "#3867C8",
+          "regjeringsbla": "#002E5E"
         },
         "support": {
-          "brand1": "#0D7A5F",
-          "brand2": "#cccb4d"
+          "support-color-1": "#BC3345",
+          "support-color-2": "#FBD036",
+          "support-color-3": "#0F6653"
         },
-        "neutral": "#24272B"
+        "neutral": "#333333"
       },
-      "borderRadius": 12
+      "borderRadius": 0
     }
   }
 }

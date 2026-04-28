@@ -15,9 +15,10 @@
     "themes/theme",
     "semantic/color",
     "semantic/modes/main-color/accent",
-    "semantic/modes/main-color/main-color-2",
-    "semantic/modes/support-color/brand1",
-    "semantic/modes/support-color/brand2",
+    "semantic/modes/main-color/regjeringsbla",
+    "semantic/modes/support-color/support-color-1",
+    "semantic/modes/support-color/support-color-2",
+    "semantic/modes/support-color/support-color-3",
     "semantic/style"
   ]
 }

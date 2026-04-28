@@ -109,26 +109,34 @@
     "group": "Main color"
   },
   {
-    "id": "866239446dd2ced912cc6d500bb44badf38e6ddb",
-    "name": "main-color-2",
+    "id": "20f202eb345f3e08eb75a98133f80aa7d26bd90a",
+    "name": "regjeringsbla",
     "selectedTokenSets": {
-      "semantic/modes/main-color/main-color-2": "enabled"
+      "semantic/modes/main-color/regjeringsbla": "enabled"
     },
     "group": "Main color"
   },
   {
-    "id": "77270e21ea69e87b1111ab73f82f2c9501ffb509",
-    "name": "brand1",
+    "id": "3be8e16ad743ddaea63802d50e1390bc0ec51c9e",
+    "name": "support-color-1",
     "selectedTokenSets": {
-      "semantic/modes/support-color/brand1": "enabled"
+      "semantic/modes/support-color/support-color-1": "enabled"
     },
     "group": "Support color"
   },
   {
-    "id": "f048e6cbea788b19c6789b0d2d9307adbcb6efe9",
-    "name": "brand2",
+    "id": "14535e7d44b0dbab359d5d951a6f39119246090d",
+    "name": "support-color-2",
     "selectedTokenSets": {
-      "semantic/modes/support-color/brand2": "enabled"
+      "semantic/modes/support-color/support-color-2": "enabled"
+    },
+    "group": "Support color"
+  },
+  {
+    "id": "83179fe40ba1746d1fd4a64c853b7fec54aa08ed",
+    "name": "support-color-3",
+    "selectedTokenSets": {
+      "semantic/modes/support-color/support-color-3": "enabled"
     },
     "group": "Support color"
   }

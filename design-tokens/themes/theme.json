@@ -66,70 +66,70 @@
         "$value": "{theme.accent.16}"
       }
     },
-    "main-color-2": {
+    "regjeringsbla": {
       "1": {
         "$type": "color",
-        "$value": "{theme.main-color-2.1}"
+        "$value": "{theme.regjeringsbla.1}"
       },
       "2": {
         "$type": "color",
-        "$value": "{theme.main-color-2.2}"
+        "$value": "{theme.regjeringsbla.2}"
       },
       "3": {
         "$type": "color",
-        "$value": "{theme.main-color-2.3}"
+        "$value": "{theme.regjeringsbla.3}"
       },
       "4": {
         "$type": "color",
-        "$value": "{theme.main-color-2.4}"
+        "$value": "{theme.regjeringsbla.4}"
       },
       "5": {
         "$type": "color",
-        "$value": "{theme.main-color-2.5}"
+        "$value": "{theme.regjeringsbla.5}"
       },
       "6": {
         "$type": "color",
-        "$value": "{theme.main-color-2.6}"
+        "$value": "{theme.regjeringsbla.6}"
       },
       "7": {
         "$type": "color",
-        "$value": "{theme.main-color-2.7}"
+        "$value": "{theme.regjeringsbla.7}"
       },
       "8": {
         "$type": "color",
-        "$value": "{theme.main-color-2.8}"
+        "$value": "{theme.regjeringsbla.8}"
       },
       "9": {
         "$type": "color",
-        "$value": "{theme.main-color-2.9}"
+        "$value": "{theme.regjeringsbla.9}"
       },
       "10": {
         "$type": "color",
-        "$value": "{theme.main-color-2.10}"
+        "$value": "{theme.regjeringsbla.10}"
       },
       "11": {
         "$type": "color",
-        "$value": "{theme.main-color-2.11}"
+        "$value": "{theme.regjeringsbla.11}"
       },
       "12": {
         "$type": "color",
-        "$value": "{theme.main-color-2.12}"
+        "$value": "{theme.regjeringsbla.12}"
       },
       "13": {
         "$type": "color",
-        "$value": "{theme.main-color-2.13}"
+        "$value": "{theme.regjeringsbla.13}"
       },
       "14": {
         "$type": "color",
-        "$value": "{theme.main-color-2.14}"
+        "$value": "{theme.regjeringsbla.14}"
       },
       "15": {
         "$type": "color",
-        "$value": "{theme.main-color-2.15}"
+        "$value": "{theme.regjeringsbla.15}"
       },
       "16": {
         "$type": "color",
-        "$value": "{theme.main-color-2.16}"
+        "$value": "{theme.regjeringsbla.16}"
       }
     },
     "neutral": {
@@ -198,136 +198,202 @@
         "$value": "{theme.neutral.16}"
       }
     },
-    "brand1": {
+    "support-color-1": {
       "1": {
         "$type": "color",
-        "$value": "{theme.brand1.1}"
+        "$value": "{theme.support-color-1.1}"
       },
       "2": {
         "$type": "color",
-        "$value": "{theme.brand1.2}"
+        "$value": "{theme.support-color-1.2}"
       },
       "3": {
         "$type": "color",
-        "$value": "{theme.brand1.3}"
+        "$value": "{theme.support-color-1.3}"
       },
       "4": {
         "$type": "color",
-        "$value": "{theme.brand1.4}"
+        "$value": "{theme.support-color-1.4}"
       },
       "5": {
         "$type": "color",
-        "$value": "{theme.brand1.5}"
+        "$value": "{theme.support-color-1.5}"
       },
       "6": {
         "$type": "color",
-        "$value": "{theme.brand1.6}"
+        "$value": "{theme.support-color-1.6}"
       },
       "7": {
         "$type": "color",
-        "$value": "{theme.brand1.7}"
+        "$value": "{theme.support-color-1.7}"
       },
       "8": {
         "$type": "color",
-        "$value": "{theme.brand1.8}"
+        "$value": "{theme.support-color-1.8}"
       },
       "9": {
         "$type": "color",
-        "$value": "{theme.brand1.9}"
+        "$value": "{theme.support-color-1.9}"
       },
       "10": {
         "$type": "color",
-        "$value": "{theme.brand1.10}"
+        "$value": "{theme.support-color-1.10}"
       },
       "11": {
         "$type": "color",
-        "$value": "{theme.brand1.11}"
+        "$value": "{theme.support-color-1.11}"
       },
       "12": {
         "$type": "color",
-        "$value": "{theme.brand1.12}"
+        "$value": "{theme.support-color-1.12}"
       },
       "13": {
         "$type": "color",
-        "$value": "{theme.brand1.13}"
+        "$value": "{theme.support-color-1.13}"
       },
       "14": {
         "$type": "color",
-        "$value": "{theme.brand1.14}"
+        "$value": "{theme.support-color-1.14}"
       },
       "15": {
         "$type": "color",
-        "$value": "{theme.brand1.15}"
+        "$value": "{theme.support-color-1.15}"
       },
       "16": {
         "$type": "color",
-        "$value": "{theme.brand1.16}"
+        "$value": "{theme.support-color-1.16}"
       }
     },
-    "brand2": {
+    "support-color-2": {
       "1": {
         "$type": "color",
-        "$value": "{theme.brand2.1}"
+        "$value": "{theme.support-color-2.1}"
       },
       "2": {
         "$type": "color",
-        "$value": "{theme.brand2.2}"
+        "$value": "{theme.support-color-2.2}"
       },
       "3": {
         "$type": "color",
-        "$value": "{theme.brand2.3}"
+        "$value": "{theme.support-color-2.3}"
       },
       "4": {
         "$type": "color",
-        "$value": "{theme.brand2.4}"
+        "$value": "{theme.support-color-2.4}"
       },
       "5": {
         "$type": "color",
-        "$value": "{theme.brand2.5}"
+        "$value": "{theme.support-color-2.5}"
       },
       "6": {
         "$type": "color",
-        "$value": "{theme.brand2.6}"
+        "$value": "{theme.support-color-2.6}"
       },
       "7": {
         "$type": "color",
-        "$value": "{theme.brand2.7}"
+        "$value": "{theme.support-color-2.7}"
       },
       "8": {
         "$type": "color",
-        "$value": "{theme.brand2.8}"
+        "$value": "{theme.support-color-2.8}"
       },
       "9": {
         "$type": "color",
-        "$value": "{theme.brand2.9}"
+        "$value": "{theme.support-color-2.9}"
       },
       "10": {
         "$type": "color",
-        "$value": "{theme.brand2.10}"
+        "$value": "{theme.support-color-2.10}"
       },
       "11": {
         "$type": "color",
-        "$value": "{theme.brand2.11}"
+        "$value": "{theme.support-color-2.11}"
       },
       "12": {
         "$type": "color",
-        "$value": "{theme.brand2.12}"
+        "$value": "{theme.support-color-2.12}"
       },
       "13": {
         "$type": "color",
-        "$value": "{theme.brand2.13}"
+        "$value": "{theme.support-color-2.13}"
       },
       "14": {
         "$type": "color",
-        "$value": "{theme.brand2.14}"
+        "$value": "{theme.support-color-2.14}"
       },
       "15": {
         "$type": "color",
-        "$value": "{theme.brand2.15}"
+        "$value": "{theme.support-color-2.15}"
       },
       "16": {
         "$type": "color",
-        "$value": "{theme.brand2.16}"
+        "$value": "{theme.support-color-2.16}"
+      }
+    },
+    "support-color-3": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.support-color-3.16}"
       }
     },
     "info": {
@@ -656,7 +722,7 @@
     },
     "base": {
       "$type": "dimension",
-      "$value": "12"
+      "$value": "0"
     },
     "scale": {
       "$type": "dimension",
